@@ -264,4 +264,43 @@ h2 .fa-arrow-right {
     font-weight: 400;
 }
 
+/* Publications section */
+
+.publication-list {
+    line-height: 1.8;
+    font-size: 0.96rem;
+}
+
+.publication-list li {
+    padding-left: 8px;
+}
+
+.publication-list li::marker {
+    font-weight: 600;
+}
+
+.publication-status {
+    display: inline-block;
+    margin-left: 5px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    opacity: 0.75;
+}
+
+/* Full-width publication card */
+
+#publications .ai-card {
+    width: 100%;
+    border-radius: 12px;
+}
+
+#publications .card-body {
+    padding: 28px !important;
+}
+
+#publications .card-title {
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
 
